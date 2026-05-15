@@ -1,0 +1,32 @@
+{
+  "pins" : [
+    {
+      "identity" : "pulltheticketcontracts",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AlbertBudanov/PullTheTicketContracts.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "6fcc8a1c5b3249bf12744e72a77a7fc6d16e368f"
+      }
+    },
+    {
+      "identity" : "pulltheticketmodels",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AlbertBudanov/PullTheTicketModels.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "fdd143dec0475e90f4b3fcfb5e2d22dbfd91e77a"
+      }
+    },
+    {
+      "identity" : "pulltheticketpersistence",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AlbertBudanov/PullTheTicketPersistence.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "985a5d1a2684f1fe9e6778ecada653a1b6cf17b2"
+      }
+    }
+  ],
+  "version" : 2
+}
